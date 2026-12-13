@@ -1,0 +1,35 @@
+# Secrets — NEVER commit real credentials
+.streamlit/secrets.toml
+.env
+.env.*
+!.streamlit/secrets.toml.example
+
+# Heavy dependency & virtual environment folders
+node_modules/
+venv/
+.venv/
+env/
+.env/
+
+# Python & test caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+

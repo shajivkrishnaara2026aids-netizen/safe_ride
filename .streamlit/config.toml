@@ -1,0 +1,8 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+# headless = true is required for Streamlit Community Cloud deployment.
+# It is safe to use locally too.
+headless = true
+port = 8501
